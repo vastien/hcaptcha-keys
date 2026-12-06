@@ -1,64 +1,68 @@
 {
-  "version": "c906d5f5a7eaa6eb771bab0e8c556b76c819726a38313f00460eb60eb9448fe3",
-  "last_checked": "2026-12-06T09:25:20.101Z",
-  "last_updated": "2026-12-06T09:25:20.101Z",
+  "version": "51508da5f7567193de34fce1bbe7f8efdf94eddc598e5212c119a3ea11e0b472",
+  "last_checked": "2026-12-06T18:09:57.886Z",
+  "last_updated": "2026-12-06T18:09:57.886Z",
   "hsw": {
     "cipher": "AES-256-GCM",
-    "request_key": "450e3c98c1f264fd338b3e494771f4d3c32f83a7163a5691865cda45e45f0e59",
+    "request_key": "4bbc80be4bb954a8accae2c70bb4c30e3cb2c0a64e8270648be843b575ebf856",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "5534185f85ecc4243179ad506f46de5f4bb7fd4f490c1bdcb76f5d4bdf0de8d4",
+    "response_key": "7efa0d4ad15385fcec7d44ff0d8f0e03f38f21d54a2701ec34406c679e004e81",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "verification": "request_key: GCM-decrypting hsw(1, pt) under it returns pt. response_key: hsw(0, iv||GCM(key,iv,pt)||tag) returns pt. Both checked against this build's own WASM module.",
     "extraction_method": "fixslice bitslice write interception + module oracle",
-    "bundle_sri": "sha256-LD8gl3Z8PODmVUOKy+XsiCBOD4PcRrHTK8409NqTj/M=",
-    "bundle_sha256": "2c3f2097767c3ce0e655438acbe5ec88204e0f83dc46b1d32bce34f4da938ff3",
-    "wasm_sha256": "f12225abaf48d188f0fe8a308b0ba34cbe5199141681a199024038f7dfc00d50",
+    "bundle_sri": "sha256-ycyl15Qj3qo+djlnLgA2esmtvTp56IcBhB/9dIM7oBk=",
+    "bundle_sha256": "c9cca5d79423deaa3e7639672e00367ac9adbd3a79e88701841ffd74833ba019",
+    "wasm_sha256": "5f97eaa504840892e34cf5ffe90f57eff2fb19b84dd89d12723bc9f0b229b421",
     "functions": {
-      "u32_writer": 316,
-      "u16_writer": 1201,
-      "u8_writer": 955,
-      "u64_writer": 327,
-      "bitslice": 834,
-      "aes_core": 999,
-      "hook_import": "a.M",
-      "hook_func": 38,
+      "u32_writer": 969,
+      "u16_writer": 651,
+      "u8_writer": 491,
+      "u64_writer": 870,
+      "bitslice": 541,
+      "aes_core": 811,
+      "hook_import": "a.B",
+      "hook_func": 27,
       "hook_unused": false,
       "fixslice_functions": [
-        324,
-        834,
-        999,
-        1012
+        541,
+        669,
+        687,
+        811,
+        843,
+        1058,
+        1082
       ],
       "accessor_count": 18
     },
-    "extracted_at": "2026-12-06T09:25:20.101Z"
+    "extracted_at": "2026-12-06T18:09:57.886Z"
   },
   "hsj": {
     "cipher": "AES-256-GCM",
-    "request_key": "450e3c98c1f264fd338b3e494771f4d3c32f83a7163a5691865cda45e45f0e59",
+    "request_key": "4bbc80be4bb954a8accae2c70bb4c30e3cb2c0a64e8270648be843b575ebf856",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "5534185f85ecc4243179ad506f46de5f4bb7fd4f490c1bdcb76f5d4bdf0de8d4",
+    "response_key": "7efa0d4ad15385fcec7d44ff0d8f0e03f38f21d54a2701ec34406c679e004e81",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "matches_hsw": true,
     "verification": "request_key: GCM-decrypting hsj(1, pt) under it returns pt. response_key: hsj(0, iv||GCM(key,iv,pt)||tag) returns pt. Checked against hsj's own code, independently of hsw.",
     "extraction_method": "fixslice bitslice write interception + hsj oracle",
-    "bundle_sha256": "e7c71d05a4788f2695e47c04306f1092c28c9f8af65b88ff9aca92ae6509709e",
+    "bundle_sha256": "7c705dbd591283a70cfc5fe4f6c7844e1c6baf5dc5e18d5c6d1a58e895ec444d",
     "functions": {
-      "u32_writer": "t$",
-      "u16_writer": "aB_",
-      "u8_writer": "agy",
-      "f32_writer": "ZX",
+      "u32_writer": "Vj",
+      "u16_writer": "js",
+      "u8_writer": "aSG",
+      "f32_writer": "nH",
       "bitslice_candidates": [
-        "aNu",
-        "Am",
-        "Bd",
-        "Yt"
+        "aiO",
+        "qf",
+        "baK",
+        "wv",
+        "WQ"
       ],
-      "aes_core": "Bd",
-      "accessor_count": 12
+      "aes_core": "wv",
+      "accessor_count": 11
     },
-    "extracted_at": "2026-12-06T09:25:20.101Z"
+    "extracted_at": "2026-12-06T18:09:57.886Z"
   }
 }
