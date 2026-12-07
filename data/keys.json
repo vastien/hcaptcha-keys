@@ -1,66 +1,66 @@
 {
-  "version": "27b5a2f9ce7dd0452915d4994274f346ef15ae72e850a9fa0a98c446f9528861",
-  "last_checked": "2026-12-07T00:34:50.094Z",
-  "last_updated": "2026-12-07T00:34:50.094Z",
+  "version": "083cd077bbab3b1cbd443c70c6185ee6c6b82c77f313e4b8f5225f67e341de03",
+  "last_checked": "2026-12-07T08:52:43.104Z",
+  "last_updated": "2026-12-07T08:52:43.104Z",
   "hsw": {
     "cipher": "AES-256-GCM",
-    "request_key": "31ace712929d897539cbb7cad314884c1bdc25845cdd6dead03e47b505ff9026",
+    "request_key": "479ae26fcf8e77b89d39f81a74230a72a1137a692e7e6aa2d91b184829f1e631",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "f233940fbfa19c2f4e83a31079e7e80a54a0c1c41e2ef3155aed49a37e239168",
+    "response_key": "b4fe3b3f06c94832a8e83002b62860e9560874ec8552f403c632eff54b4aabc3",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "verification": "request_key: GCM-decrypting hsw(1, pt) under it returns pt. response_key: hsw(0, iv||GCM(key,iv,pt)||tag) returns pt. Both checked against this build's own WASM module.",
     "extraction_method": "fixslice bitslice write interception + module oracle",
-    "bundle_sri": "sha256-iCkeLG0bXzNVi/bznddmtj3PCDYcAdH66/PYIou8vTQ=",
-    "bundle_sha256": "88291e2c6d1b5f33558bf6f39dd766b63dcf08361c01d1faebf3d8228bbcbd34",
-    "wasm_sha256": "9bacfa2fd8aada4be5e8d04d42e9da270ecd9c5b384a9edae14040f0353db34e",
+    "bundle_sri": "sha256-uKD1fyhdURD+Fwqd0Mn6CC1ebBqVlsa76CPMzRrK9+U=",
+    "bundle_sha256": "b8a0f57f285d5110fe170a9dd0c9fa082d5e6c1a9596c6bbe823cccd1acaf7e5",
+    "wasm_sha256": "b57b2f4e0abd577d9fb9f6568128dd66b108b20f114fa94e46b2cb85a56198a4",
     "functions": {
-      "u32_writer": 298,
-      "u16_writer": 826,
-      "u8_writer": 494,
-      "u64_writer": 670,
-      "bitslice": 1125,
-      "aes_core": 1066,
-      "hook_import": "a.a",
-      "hook_func": 0,
+      "u32_writer": 690,
+      "u16_writer": 493,
+      "u8_writer": 758,
+      "u64_writer": 1037,
+      "bitslice": 407,
+      "aes_core": 599,
+      "hook_import": "a.r",
+      "hook_func": 17,
       "hook_unused": false,
       "fixslice_functions": [
-        653,
-        706,
-        1066,
-        1125,
-        1221
+        407,
+        599,
+        755,
+        1117,
+        1204
       ],
-      "accessor_count": 18
+      "accessor_count": 17
     },
-    "extracted_at": "2026-12-07T00:34:50.094Z"
+    "extracted_at": "2026-12-07T08:52:43.104Z"
   },
   "hsj": {
     "cipher": "AES-256-GCM",
-    "request_key": "31ace712929d897539cbb7cad314884c1bdc25845cdd6dead03e47b505ff9026",
+    "request_key": "479ae26fcf8e77b89d39f81a74230a72a1137a692e7e6aa2d91b184829f1e631",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "f233940fbfa19c2f4e83a31079e7e80a54a0c1c41e2ef3155aed49a37e239168",
+    "response_key": "b4fe3b3f06c94832a8e83002b62860e9560874ec8552f403c632eff54b4aabc3",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "matches_hsw": true,
     "verification": "request_key: GCM-decrypting hsj(1, pt) under it returns pt. response_key: hsj(0, iv||GCM(key,iv,pt)||tag) returns pt. Checked against hsj's own code, independently of hsw.",
     "extraction_method": "fixslice bitslice write interception + hsj oracle",
-    "bundle_sha256": "e0ec7e72969cf8ff807c34657bbfb98cabdff2ab8858bd9972a7ac6ba99ab705",
+    "bundle_sha256": "9b19c9681d56d1163f136e77549d9413ae2d2f625ee9c23fe90e67285e0f0996",
     "functions": {
-      "u32_writer": "IN",
-      "u16_writer": "aaJ",
-      "u8_writer": "afC",
-      "f32_writer": "He",
+      "u32_writer": "aVs",
+      "u16_writer": "amI",
+      "u8_writer": "aUP",
+      "f32_writer": "li",
       "bitslice_candidates": [
-        "azh",
-        "aCD",
-        "aBe",
-        "ej",
-        "aBG"
+        "aRK",
+        "bS",
+        "b",
+        "Ap",
+        "lm"
       ],
-      "aes_core": "ej",
+      "aes_core": "Ap",
       "accessor_count": 11
     },
-    "extracted_at": "2026-12-07T00:34:50.094Z"
+    "extracted_at": "2026-12-07T08:52:43.104Z"
   }
 }
