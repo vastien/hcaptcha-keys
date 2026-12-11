@@ -4,9 +4,9 @@
 > build's own WASM module and confirmed against it before being published — plus
 > the AES-128-CBC key that build seals its `fingerprint_blob` with.
 
-![Last checked](https://img.shields.io/badge/last_checked-2026-12-11_03%3A47%3A11_UTC-blue)
-![Last updated](https://img.shields.io/badge/last_updated-2026-12-11_03%3A47%3A11_UTC-green)
-![Build](https://img.shields.io/badge/build-0b2ce71e6fa474e4-lightgrey)
+![Last checked](https://img.shields.io/badge/last_checked-2026-12-11_21%3A19%3A14_UTC-blue)
+![Last updated](https://img.shields.io/badge/last_updated-2026-12-11_21%3A19%3A14_UTC-green)
+![Build](https://img.shields.io/badge/build-c4233999257f9639-lightgrey)
 ![Keys confirmed](https://img.shields.io/badge/keys_confirmed-both-brightgreen)
 
 ## ⚠️ Disclaimer
@@ -29,12 +29,12 @@ claim is that bundle's SRI hash. Keys here are indexed by that build hash.
 
 | Field | Value |
 |-------|-------|
-| **Build** | `0b2ce71e6fa474e4dc18ec6b95f3c8c63c34fc82a42a9dcc5569cc0b426e400f` |
-| **Bundle** | `https://newassets.hcaptcha.com/c/0b2ce71e6fa474e4dc18ec6b95f3c8c63c34fc82a42a9dcc5569cc0b426e400f/hsw.js` |
-| **Bundle SRI** | `sha256-tzHVQJXxk/1cze3Z2TwiF1VOJNYIAqjpd/TqaRqd5r4=` |
-| **Runtime WASM sha256** | `c1ff3787187c530f90e5890e3a903ddba5f8634ae074424d75e507fc0e30d278` |
-| **Last checked** | 2026-12-11 03:47:11 UTC |
-| **Last updated** | 2026-12-11 03:47:11 UTC |
+| **Build** | `c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6` |
+| **Bundle** | `https://newassets.hcaptcha.com/c/c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6/hsw.js` |
+| **Bundle SRI** | `sha256-udNuXt2Jxdh3XFElm0CvzN/NvCGqu1LFKUJYxwlFVQk=` |
+| **Runtime WASM sha256** | `378514115f9da11700c0b8e33c3884b7c35324be366329a6df8f07e782683deb` |
+| **Last checked** | 2026-12-11 21:19:14 UTC |
+| **Last updated** | 2026-12-11 21:19:14 UTC |
 
 ## HSW keys
 
@@ -43,8 +43,8 @@ Cipher: **AES-256-GCM**. Wire format both ways:
 
 | Key | Value | What it is for |
 |-----|-------|----------------|
-| request\_key | `04905d5519553c857a19bde99acf185968778cec49dc23b1f4959079d430665a` | Encrypts the outbound request body — the key `hsw(1, plaintext)` uses |
-| response\_key | `76e25b74929da7f38c1ad10461648dbd8d92b177c2efcb8dbf51c55090377e21` | Decrypts the `/getcaptcha` response — the key `hsw(0, blob)` uses |
+| request\_key | `0e99f4f4a6880025263d8e7de80ac37e5cc24385bcf815acbb8fdbff60439cbb` | Encrypts the outbound request body — the key `hsw(1, plaintext)` uses |
+| response\_key | `584b21eca812057dabff6ca675b5d398661b49483af559c82280d31bfc87a340` | Decrypts the `/getcaptcha` response — the key `hsw(0, blob)` uses |
 
 They are **two different keys**, and neither one works in place of the other.
 
@@ -146,13 +146,12 @@ build**. The extractor re-derives them from scratch every run.
 
 | Role | Index |
 |------|-------|
-| u32 writer | `533` |
-| u16 writer | `833` |
-| u8 writer | `309` |
-| u64 writer | `770` |
-| fixslice bitslice | `1089` |
-| AES core | `368` |
-| hook import | `a.u (func 20)` |
+| u32 writer | `373` |
+| u8 writer | `393` |
+| u64 writer | `1138` |
+| fixslice bitslice | `1201` |
+| AES core | `195` |
+| hook import | `a.g (func 6)` |
 
 ## HSJ keys
 
@@ -168,8 +167,8 @@ response_key K  is accepted iff  hsj(0, iv || GCM(K,iv,pt) || tag) == pt
 
 | Key | Value | Same as hsw |
 |-----|-------|-------------|
-| request\_key | `04905d5519553c857a19bde99acf185968778cec49dc23b1f4959079d430665a` | yes |
-| response\_key | `76e25b74929da7f38c1ad10461648dbd8d92b177c2efcb8dbf51c55090377e21` | yes |
+| request\_key | `0e99f4f4a6880025263d8e7de80ac37e5cc24385bcf815acbb8fdbff60439cbb` | yes |
+| response\_key | `584b21eca812057dabff6ca675b5d398661b49483af559c82280d31bfc87a340` | yes |
 
 So one keyring covers a build whichever bundle a client is served.
 
