@@ -1,66 +1,69 @@
 {
-  "version": "680a75092eeb8220c4bd991089bba4da7cef3579289f1ec8d12ddd64cb3cb589",
-  "last_checked": "2026-12-12T11:26:47.575Z",
-  "last_updated": "2026-12-12T11:26:47.575Z",
+  "version": "7a846436bea7b4c2c9b487632af10530e5a4c1b9bd9466bc41e0e97b44a45a36",
+  "last_checked": "2026-12-13T03:13:31.893Z",
+  "last_updated": "2026-12-13T03:13:31.893Z",
   "hsw": {
     "cipher": "AES-256-GCM",
-    "request_key": "80bcddebeb66d42ab05a91521875d096e7e88fa3b0672c57bbe4b0486f1b155a",
+    "request_key": "1a9b355e72b93603e9bbcdecac208b974ce701b3ac169e0c6b104370459bd206",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "b4891529e495a8c41b917b5917b174262f2ee1e5339409e63686263ea4a09c5b",
+    "response_key": "8a52ac6ab23ffaf0b2b7f946c7383972080c2f067f499f188b08e982a05e01ea",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "verification": "request_key: GCM-decrypting hsw(1, pt) under it returns pt. response_key: hsw(0, iv||GCM(key,iv,pt)||tag) returns pt. Both checked against this build's own WASM module.",
     "extraction_method": "fixslice bitslice write interception + module oracle",
-    "bundle_sri": "sha256-BDCU1smwMG3CIJ1vaxhatzIZXEQ3Rx/HSCTa3WztJx4=",
-    "bundle_sha256": "043094d6c9b0306dc2209d6f6b185ab732195c4437471fc74824dadd6ced271e",
-    "wasm_sha256": "8bfd1277fab1281619b62160775389c9e8219363726343a993c9487ee4e3d8c9",
+    "bundle_sri": "sha256-FxzBc4nLRW63FDdp7lW3K8b+LxzBo8+oNrbgR5f2XFQ=",
+    "bundle_sha256": "171cc17389cb456eb7143769ee55b72bc6fe2f1cc1a3cfa836b6e04797f65c54",
+    "wasm_sha256": "0a24afc64d58cb11cb039d3003a02eed8cd0a81c43e488d3c1d3df1779edf95c",
     "functions": {
-      "u32_writer": 1014,
-      "u16_writer": 344,
-      "u8_writer": 464,
-      "u64_writer": 872,
-      "bitslice": 651,
-      "aes_core": 446,
-      "hook_import": "a.u",
-      "hook_func": 20,
+      "u32_writer": 1016,
+      "u16_writer": 803,
+      "u8_writer": 488,
+      "u64_writer": 1031,
+      "bitslice": 1177,
+      "aes_core": 801,
+      "hook_import": "a.N",
+      "hook_func": 39,
       "hook_unused": false,
       "fixslice_functions": [
-        446,
-        651,
-        845,
-        1109,
-        1171
+        321,
+        801,
+        819,
+        951,
+        1105,
+        1177,
+        1221
       ],
-      "accessor_count": 18
+      "accessor_count": 19
     },
-    "extracted_at": "2026-12-12T11:26:47.575Z"
+    "extracted_at": "2026-12-13T03:13:31.893Z"
   },
   "hsj": {
     "cipher": "AES-256-GCM",
-    "request_key": "80bcddebeb66d42ab05a91521875d096e7e88fa3b0672c57bbe4b0486f1b155a",
+    "request_key": "1a9b355e72b93603e9bbcdecac208b974ce701b3ac169e0c6b104370459bd206",
     "request_wire": "iv(12) || ct(N) || tag(16)",
-    "response_key": "b4891529e495a8c41b917b5917b174262f2ee1e5339409e63686263ea4a09c5b",
+    "response_key": "8a52ac6ab23ffaf0b2b7f946c7383972080c2f067f499f188b08e982a05e01ea",
     "response_wire": "iv(12) || ct(N) || tag(16)",
     "verified": true,
     "matches_hsw": true,
     "verification": "request_key: GCM-decrypting hsj(1, pt) under it returns pt. response_key: hsj(0, iv||GCM(key,iv,pt)||tag) returns pt. Checked against hsj's own code, independently of hsw.",
     "extraction_method": "fixslice bitslice write interception + hsj oracle",
-    "bundle_sha256": "f5e428936a214b269ea6f4341d7ec59c8795be54baaf91e14bcdb820c1e84c3f",
+    "bundle_sha256": "517462cbd4d5eba5deacff08e36b3aa7ac449a5834dbb7c7f6cca22df8795d24",
     "functions": {
-      "u32_writer": "XH",
-      "u16_writer": "amg",
-      "u8_writer": "aEY",
-      "f32_writer": "UY",
+      "u32_writer": "$A",
+      "u16_writer": "MX",
+      "u8_writer": "aXE",
+      "f32_writer": "aGm",
       "bitslice_candidates": [
-        "bbP",
-        "EH",
-        "ZE",
-        "GM",
-        "aWw"
+        "U",
+        "FK",
+        "awI",
+        "Lb",
+        "yh",
+        "om"
       ],
-      "aes_core": "GM",
+      "aes_core": "yh",
       "accessor_count": 12
     },
-    "extracted_at": "2026-12-12T11:26:47.575Z"
+    "extracted_at": "2026-12-13T03:13:31.893Z"
   }
 }
