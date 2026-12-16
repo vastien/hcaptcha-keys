@@ -1,0 +1,69 @@
+{
+  "version": "73e278958d8188ddaf31772dae84fd292c06ee70c8658d5106923ee99a71f7d4",
+  "last_checked": "2026-12-16T01:30:01.938Z",
+  "last_updated": "2026-12-16T01:30:01.938Z",
+  "hsw": {
+    "cipher": "AES-256-GCM",
+    "request_key": "2bd8dbc67b03c640f6f7b5facb19964d3ef5fd7df6eccecf569d22757fe7dc69",
+    "request_wire": "iv(12) || ct(N) || tag(16)",
+    "response_key": "7b1defcb163df7480c23e758a872b38ba3867f5e71efa56c7f2cc7b1a104769c",
+    "response_wire": "iv(12) || ct(N) || tag(16)",
+    "verified": true,
+    "verification": "request_key: GCM-decrypting hsw(1, pt) under it returns pt. response_key: hsw(0, iv||GCM(key,iv,pt)||tag) returns pt. Both checked against this build's own WASM module.",
+    "extraction_method": "fixslice bitslice write interception + module oracle",
+    "bundle_sri": "sha256-M0n1tFtG1GTorE4cJUlZovctBeosjFK3PbmKCBhfXDg=",
+    "bundle_sha256": "3349f5b45b46d464e8ac4e1c254959a2f72d05ea2c8c52b73db98a08185f5c38",
+    "wasm_sha256": "9839abc3e16bce88731cef072f15b54fb1d9ab396fc6ba3a750519a393d55886",
+    "functions": {
+      "u32_writer": 852,
+      "u16_writer": 998,
+      "u8_writer": 1017,
+      "u64_writer": 1150,
+      "bitslice": 319,
+      "aes_core": 613,
+      "hook_import": "a.Z",
+      "hook_func": 51,
+      "hook_unused": false,
+      "fixslice_functions": [
+        260,
+        319,
+        613,
+        795,
+        1029,
+        1069
+      ],
+      "accessor_count": 17
+    },
+    "extracted_at": "2026-12-16T01:30:01.938Z"
+  },
+  "hsj": {
+    "cipher": "AES-256-GCM",
+    "request_key": "2bd8dbc67b03c640f6f7b5facb19964d3ef5fd7df6eccecf569d22757fe7dc69",
+    "request_wire": "iv(12) || ct(N) || tag(16)",
+    "response_key": "7b1defcb163df7480c23e758a872b38ba3867f5e71efa56c7f2cc7b1a104769c",
+    "response_wire": "iv(12) || ct(N) || tag(16)",
+    "verified": true,
+    "matches_hsw": true,
+    "verification": "request_key: GCM-decrypting hsj(1, pt) under it returns pt. response_key: hsj(0, iv||GCM(key,iv,pt)||tag) returns pt. Checked against hsj's own code, independently of hsw.",
+    "extraction_method": "fixslice bitslice write interception + hsj oracle",
+    "bundle_sha256": "e3a3c41ab1681a8da814aee111ed71fe21df41dfe7cce669750224ca2b2cba16",
+    "functions": {
+      "u32_writer": "vG",
+      "u16_writer": "aeC",
+      "u8_writer": "aNZ",
+      "f32_writer": "aPb",
+      "bitslice_candidates": [
+        "lG",
+        "Cd",
+        "lE",
+        "mP",
+        "ayM",
+        "asU"
+      ],
+      "aes_core": "ayM",
+      "accessor_count": 12
+    },
+    "extracted_at": "2026-12-16T01:30:01.938Z"
+  },
+  "archived_at": "2026-12-16T01:30:01.938Z"
+}
